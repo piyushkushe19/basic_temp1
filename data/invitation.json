@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "pageTitle": "Harsha & Raghav | Wedding Invitation",
+    "description": "Join Harsha and Raghav as they celebrate their wedding in September 2026.",
+    "themeColor": "#4A071B",
+    "ogImage": "assets/images/images1.jpg"
+  },
+
+  "couple": {
+    "groomName": "Raghavender",
+    "groomShortName": "Raghav",
+    "groomFullName": "R. Durai Raghavender",
+    "brideName": "Harshinee",
+    "brideShortName": "Harsha",
+    "brideFullName": "S. Harshinee",
+    "groomQualification": "B.A., LL.B. (Hons.)",
+    "brideQualification": "B.B.A., LL.B. (Hons.)",
+    "monogramBride": "H",
+    "monogramGroom": "R",
+    "tagline": "TOGETHER, A BRIGHTER FOREVER",
+    "welcomeMessage": "Together with our families, we invite you to celebrate our wedding.",
+    "introEyebrow": "TOGETHER WITH<br>THEIR FAMILIES",
+    "introClosing": "A celebration of us.<br><em>And everyone we love.</em>",
+    "heroEyebrow": "A LOVE LIKE OURS.",
+    "heroScript": "finally,<br><em>forever.</em>",
+    "heroNoteLeft": "Good People<br>Brighter Days<br>Greater Stories<br><span>♡</span>",
+    "heroNoteRight": "Better<br>Together<br><span>♡</span>",
+    "scrollHint": "SCROLL TO UNFOLD",
+    "formalPreface": "With hearts full of love,<br>we invite you to celebrate the wedding of",
+    "memoryLine": "Four years. Countless memories.<br><em>A lifetime still to come.</em>"
+  },
+
+  "families": {
+    "groomParents": "S/o Mrs. K. Malathi &amp; In loving memory of Mr. P. Ram Manohar",
+    "brideParents": "D/o Mr. R. Senthilkumaran &amp; Mrs. R.K. Latha",
+    "formalSideLeft": "SAME<br>PEOPLE<br>BRIGHTER<br>DAYS<br><span>—</span>",
+    "formalSideRight": "BETTER<br>TOGETHER<br>ALWAYS<br><span>—</span>"
+  },
+
+  "wedding": {
+    "date": "2026-09-13",
+    "displayDate": "13 September 2026",
+    "displayDateShort": "13 Sep",
+    "displayDateDots": "13 · 09 · 2026",
+    "day": "Sunday",
+    "dayNumber": "13",
+    "month": "September",
+    "monthIndex": 9,
+    "year": "2026",
+    "time": "10:30 AM – 12:30 PM",
+    "city": "Thanjavur",
+    "countdownEnabled": true
+  },
+
+  "venue": {
+    "name": "PLA ALAMELU MAHAL",
+    "address": "New No. 74C/2G1, Thiruvaiyaru Bypass (Near Toyota Showroom), Pillaiyarpatti, Thanjavur – 613403",
+    "city": "Thanjavur",
+    "eyebrow": "WHERE WE GATHER",
+    "note": "We can’t wait to celebrate<br><em>this beautiful moment with you.</em>",
+    "googleMapsUrl": "https://maps.app.goo.gl/GhhPisrECWKEjMKe6",
+    "mapEmbedUrl": "",
+    "dates": [
+      { "date": "12 Sep", "label": "RECEPTION" },
+      { "date": "13 Sep", "label": "WEDDING" }
+    ]
+  },
+
+  "reception": {
+    "enabled": true,
+    "eyebrow": "LET THE CELEBRATIONS BEGIN",
+    "title": "Reception",
+    "date": "2026-09-12",
+    "displayDate": "12 September 2026",
+    "dayNumber": "12",
+    "day": "Saturday",
+    "month": "September",
+    "year": "2026",
+    "venue": "PLA ALAMELU MAHAL",
+    "address": "Thanjavur, Tamil Nadu",
+    "calendarLabel": "ADD TO GOOGLE CALENDAR ↗",
+    "closing": "An evening of music, joy, and togetherness.",
+    "schedule": [
+      {
+        "icon": "dj",
+        "time": "6:00 PM – 7:00 PM",
+        "title": "DJ Session",
+        "note": ""
+      },
+      {
+        "icon": "concert",
+        "time": "7:00 PM – 9:00 PM",
+        "title": "Musical Concert",
+        "note": "Dr. Sirkazhi G. Sivachidambaram, M.D."
+      },
+      {
+        "icon": "dj",
+        "time": "9:00 PM – 10:00 PM",
+        "title": "DJ Session",
+        "note": ""
+      },
+      {
+        "icon": "dinner",
+        "time": "From 7:00 PM onwards",
+        "title": "Dinner",
+        "note": "Vegetarian · Buffet &amp; Traditional Serving"
+      }
+    ]
+  },
+
+  "weddingCelebration": {
+    "enabled": true,
+    "eyebrow": "THE DAY WE SAY ALWAYS",
+    "title": "Wedding",
+    "titleAccent": "Celebration",
+    "intro": "Three moments.<br>A lifetime together.",
+    "calendarLabel": "ADD TO<br>CALENDAR",
+    "closing": "SAME PEOPLE.<br>BRIGHTER DAYS.<br>TOGETHER ALWAYS.",
+    "schedule": [
+      {
+        "icon": "breakfast",
+        "time": "From 7:30 AM onwards",
+        "title": "Breakfast",
+        "note": "A warm start with loved ones."
+      },
+      {
+        "icon": "muhurtham",
+        "time": "10:30 AM – 12:30 PM",
+        "title": "Muhurtham",
+        "note": "The moment we become one."
+      },
+      {
+        "icon": "lunch",
+        "time": "From 12:00 PM onwards",
+        "title": "Lunch",
+        "note": "Good food, great company.",
+        "small": "Both Vegetarian &amp; Non-Vegetarian"
+      }
+    ]
+  },
+
+  "events": [
+    {
+      "name": "Reception",
+      "date": "2026-09-12",
+      "displayDate": "12 September 2026",
+      "time": "6:00 PM onwards",
+      "venue": "PLA ALAMELU MAHAL",
+      "address": "Thanjavur, Tamil Nadu",
+      "description": "An evening of music, joy, and togetherness.",
+      "image": "assets/images/reception-botanical-bg-v1.webp",
+      "enabled": true
+    },
+    {
+      "name": "Wedding Ceremony",
+      "date": "2026-09-13",
+      "displayDate": "13 September 2026",
+      "time": "10:30 AM – 12:30 PM",
+      "venue": "PLA ALAMELU MAHAL",
+      "address": "Thanjavur, Tamil Nadu",
+      "description": "Join us as we begin our forever.",
+      "image": "assets/images/wedding-ceremony-bg-v1.webp",
+      "enabled": true
+    },
+    {
+      "name": "Chennai Reception",
+      "date": "2026-09-20",
+      "displayDate": "20 September 2026",
+      "time": "6:30 PM onwards",
+      "venue": "GPL MAHAL",
+      "address": "Chennai, Tamil Nadu",
+      "description": "One more evening of smiles and stories.",
+      "image": "assets/images/chennai-reception-bg-v1.webp",
+      "enabled": true
+    }
+  ],
+
+  "saveTheDate": {
+    "enabled": true,
+    "eyebrow": "KEEP A LITTLE SPACE FOR US",
+    "title": "Save the",
+    "titleAccent": "date.",
+    "coupleLine": "Harsha &amp; Raghav",
+    "subLine": "ARE GETTING MARRIED",
+    "month": "September",
+    "year": "2026",
+    "countdownLabel": "FOREVER BEGAN ON",
+    "calendarButton": "SAVE ALL TO GOOGLE CALENDAR ↗",
+    "highlights": [
+      { "day": 12, "label": "Thanjavur Reception", "legend": "Reception" },
+      { "day": 13, "label": "Wedding", "legend": "Wedding" },
+      { "day": 20, "label": "Chennai Reception", "legend": "Chennai" }
+    ]
+  },
+
+  "story": {
+    "enabled": true,
+    "eyebrow": "THREE FRAMES · ONE FOREVER",
+    "title": "Our",
+    "titleAccent": "Story",
+    "note": "The little moments that became our forever.",
+    "clickHint": "Tap a photo to open it",
+    "chapters": [
+      {
+        "number": "01",
+        "eyebrow": "THE BEGINNING",
+        "heading": "Some stories simply <em>find you.</em>",
+        "image": "assets/images/story-g1-CZ_vWAxx.webp",
+        "alt": "Harsha and Raghav sharing a moment together"
+      },
+      {
+        "number": "02",
+        "eyebrow": "THROUGH YOUR LENS",
+        "heading": "You, through <em>my eyes.</em>",
+        "image": "assets/images/story-g2-GipUrlbm.webp",
+        "alt": "Harsha and Raghav celebrating their story together"
+      },
+      {
+        "number": "03",
+        "eyebrow": "HERE. ALWAYS.",
+        "heading": "Four years. <em>Forever to go.</em>",
+        "image": "assets/images/story-g3-BMLKUAJT.webp",
+        "alt": "Harsha and Raghav together in a cherished memory"
+      }
+    ]
+  },
+
+  "campusStory": {
+    "enabled": true,
+    "eyebrow": "TWO WORLDS. ONE BEAUTIFUL CHANCE.",
+    "title": "Different places.<br>Different dreams.",
+    "ending": "One Campus<br>brought us together —<em>and the rest<br>is our forever.</em>"
+  },
+
+  "scratchDate": {
+    "enabled": true,
+    "title": "A date to<br><em>remember.</em>",
+    "sideNote": "Better<br>Together<br><span>♡</span>",
+    "label": "WEDDING DAY",
+    "button": "TAP TO REVEAL DATE",
+    "revealedLabel": "OUR FOREVER HAS A DATE.",
+    "canvasText": ["S C R A T C H", "T O   R E V E A L"]
+  },
+
+  "chennaiReception": {
+    "enabled": true,
+    "eyebrow": "ONE MORE CELEBRATION",
+    "city": "Chennai",
+    "titleAccent": "reception.",
+    "date": "2026-09-20",
+    "dayNumber": "20",
+    "day": "Sunday",
+    "month": "September",
+    "year": "2026",
+    "time": "6:30 PM onwards",
+    "dinnerLabel": "DINNER · Vegetarian Serving",
+    "inviteLine": ["Couldn’t celebrate with us in", "Thanjavur?"],
+    "body": "Join us in Chennai for an evening filled with smiles,<br>stories, reunions, photographs, and celebrations.",
+    "venueLabel": "THE VENUE",
+    "venueName": "GPL MAHAL",
+    "venueAddress": "104, Perambur Red Hills High Road, Pachaiappan Colony, Roja Nagar, Lakshmipuram, Chennai – 600099",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=GPL%20MAHAL%2C%20104%2C%20Perambur%20Red%20Hills%20High%20Road%2C%20Pachaiappan%20Colony%2C%20Roja%20Nagar%2C%20Lakshmipuram%2C%20Chennai%20%E2%80%93%20600099",
+    "mapButton": "VIEW LOCATION ↗",
+    "calendarButton": "SAVE TO GOOGLE CALENDAR ↗"
+  },
+
+  "rsvp": {
+    "enabled": true,
+    "eyebrow": "A LITTLE NOTE FROM YOU",
+    "title": "Will you<br><em>celebrate</em><br>with us?",
+    "intro": "Your presence would make<br>our celebration even more special.",
+    "flourish": "with love,",
+    "replyPrompt": "YOUR REPLY, WITH LOVE",
+    "nameLabel": "YOUR FULL NAME",
+    "namePlaceholder": "The name we’ll save a place for",
+    "attendanceLabel": "WILL YOU ATTEND?",
+    "acceptLabel": "JOYFULLY ACCEPTS",
+    "declineLabel": "REGRETFULLY DECLINES",
+    "messageLabel": "A NOTE FOR {{couple}}",
+    "messagePlaceholder": "Leave your wishes for the couple...",
+    "maxMessageLength": 500,
+    "submitLabel": "SEND MY RSVP",
+    "privacyNote": "Your details are shared only with the celebration’s hosts.",
+    "method": "whatsapp",
+    "endpoint": "",
+    "thankYouTitle": "Thank you!",
+    "thankYouMessage": "Your RSVP has reached us. We can’t wait to celebrate with you.",
+    "declineThankYouMessage": "Thank you for letting us know. You will be missed."
+  },
+
+  "thankYou": {
+    "eyebrow": "WITH GRATEFUL HEARTS",
+    "title": "Thank",
+    "titleAccent": "You",
+    "subtitle": "FOR EVERY SMILE, EVERY BLESSING,<br>AND EVERY BEAUTIFUL MEMORY.",
+    "sideLeft": "SAME<br>PEOPLE.<br>BRIGHTER<br>DAYS.<br>TOGETHER<br>ALWAYS.",
+    "sideRight": "Thank you<br>for being<br>a part of<br>our story.<br><span>♡</span>",
+    "farewell": "UNTIL WE MEET AGAIN,<br>KEEP US IN YOUR PRAYERS.",
+    "farewellLabel": "WITH LOVE"
+  },
+
+  "map": {
+    "enabled": false,
+    "embedUrl": "",
+    "title": "Find us here"
+  },
+
+  "gallery": {
+    "enabled": false,
+    "images": []
+  },
+
+  "media": {
+    "backgroundMusic": "assets/music/wedding.mp3",
+    "heroImage": "assets/images/hero-editorial-v1.webp",
+    "heroImageAlt": "Harshinee and Raghav celebrating together",
+    "heroImageSrcSet": "assets/images/hero-480-BHW0jGku.webp 480w, assets/images/hero-960-B-O240Wy.webp 960w, assets/images/hero-1070-awikP8cy.webp 1070w",
+    "heroImageSizes": "(max-width: 700px) 100vw, 52vw",
+    "introImage": "assets/images/intro-envelope-luxury-v2.webp",
+    "introImageDesktop": "assets/images/intro-envelope-desktop-v1.webp",
+    "campusImage": "assets/images/campus-story-v1.webp",
+    "campusImageAlt": "A warmly lit university courtyard framed by burgundy arches",
+    "scratchImage": "assets/images/scratch-editorial-bg-v1.webp",
+    "scratchImageAlt": "Harsha and Raghav embracing beside the water, framed with burgundy roses",
+    "formalImage": "assets/images/formal-invitation-bg-v2.webp",
+    "formalImageAlt": "Harsha and Raghav holding hands and carrying roses beside the water"
+  },
+
+  "contact": {
+    "groomPhone": "+919876543210",
+    "bridePhone": "+919876543211",
+    "whatsappNumber": "+919876543210"
+  },
+
+  "social": {
+    "hashtag": "",
+    "instagram": ""
+  },
+
+  "footer": {
+    "coupleLine": "Harsha × Raghav",
+    "dateLine": "September 2026",
+    "creditText": "Made with ♡ by",
+    "creditName": "Webora Digital",
+    "ctaLabel": "Create Your Own Invitation",
+    "ctaUrl": "https://wa.me/918124548133?text=Hi%21%20I%27d%20like%20to%20create%20my%20own%20premium%20digital%20invitation"
+  },
+
+  "settings": {
+    "showCountdown": true,
+    "showEvents": true,
+    "showGallery": false,
+    "showMap": false,
+    "showFamilyDetails": true,
+    "showMusic": true,
+    "showRSVP": true,
+    "showStory": true,
+    "showScratchDate": true,
+    "showCampusStory": true,
+    "showChennaiReception": true
+  }
+}
